@@ -1,0 +1,8 @@
+django>=4.2
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+gunicorn
+whitenoise
